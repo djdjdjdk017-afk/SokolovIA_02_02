@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Конвертер единиц информации</string>
+    <string name="title_choice">Выбор единиц информации</string>
+    <string name="en_num">Введите число</string>
+    <string name="en_login">Введите логин</string>
+    <string name="en_pass">Введите пароль</string>
+    <string name="start">Начать</string>
+    <string name="from">Из</string>
+    <string name="in">В</string>
+    <string name="b">Байт</string>
+    <string name="kb">Килобайт</string>
+    <string name="mb">Мегабайт</string>
+    <string name="gb">Гигабайт</string>
+    <string name="btn_calc">Вычислить</string>
+    <string name="result">Результат</string>
+    <string name="entered_num">Введенное число</string>
+    <string name="btn_back">Назад</string>
+</resources>
